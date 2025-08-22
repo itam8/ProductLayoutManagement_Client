@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="540.0" prefWidth="960.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.productlayoutmanagement_client.controller.ManagementForAdminController">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="73.0" prefWidth="960.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#stopRobots" text="Остановить работу">
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#resumeRobots" text="Возобновить работу" />
+         </children></HBox>
+      <ScrollPane focusTraversable="false" prefHeight="514.0" prefWidth="960.0" style="-fx-background-color: transparent; -fx-border-color: gray;" VBox.vgrow="ALWAYS">
+         <content>
+            <Pane fx:id="pane" prefHeight="1080.0" prefWidth="1920.0" style="-fx-background-color: white;" />
+         </content>
+         <VBox.margin>
+            <Insets top="20.0" />
+         </VBox.margin>
+      </ScrollPane>
+   </children>
+</VBox>

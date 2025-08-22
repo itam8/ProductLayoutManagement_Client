@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="540.0" prefWidth="960.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.productlayoutmanagement_client.controller.SettingsController">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="73.0" prefWidth="960.0">
+         <children>
+            <Label text="Периодичность проверки в часах:" />
+            <Spinner fx:id="checkingFrequencySpinner" prefHeight="25.0" prefWidth="60.0">
+               <HBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </HBox.margin>
+            </Spinner>
+            <Button mnemonicParsing="false" onAction="#saveCheckingFrequency" prefHeight="25.0" prefWidth="110.0" text="Сохранить">
+               <HBox.margin>
+                  <Insets left="30.0" />
+               </HBox.margin></Button>
+         </children></HBox>
+      <Button mnemonicParsing="false" onAction="#saveProducts" prefHeight="25.0" prefWidth="110.0" text="Сохранить">
+         <VBox.margin>
+            <Insets bottom="20.0" top="20.0" />
+         </VBox.margin>
+      </Button>
+      <TableView fx:id="productsTable" editable="true" prefHeight="200.0" prefWidth="200.0" VBox.vgrow="ALWAYS">
+         <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+         </columnResizePolicy>
+      </TableView>
+   </children>
+</VBox>

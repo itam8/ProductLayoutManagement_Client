@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="540.0" prefWidth="960.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.productlayoutmanagement_client.controller.LoginController">
+   <children>
+      <Label layoutX="327.0" layoutY="183.0" text="Логин" />
+      <Label layoutX="319.0" layoutY="234.0" text="Пароль" />
+      <PasswordField fx:id="passwordField" focusTraversable="false" layoutX="365.0" layoutY="230.0" prefHeight="25.0" prefWidth="230.0" AnchorPane.leftAnchor="365.0" AnchorPane.rightAnchor="365.0" />
+      <TextField fx:id="loginField" focusTraversable="false" layoutX="365.0" layoutY="179.0" prefHeight="25.0" prefWidth="230.0" AnchorPane.leftAnchor="365.0" AnchorPane.rightAnchor="365.0" AnchorPane.topAnchor="179.0" />
+      <Label layoutX="455.0" layoutY="87.0" prefHeight="35.0" prefWidth="53.0" text="Вход" AnchorPane.leftAnchor="452.0" AnchorPane.rightAnchor="452.0" AnchorPane.topAnchor="87.0">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+      <Button layoutX="430.0" layoutY="296.0" mnemonicParsing="false" onAction="#login" prefHeight="25.0" prefWidth="100.0" text="Войти" AnchorPane.leftAnchor="430.0" AnchorPane.rightAnchor="430.0" />
+      <Label fx:id="errorLabel" layoutX="385.0" layoutY="262.0" prefHeight="17.0" prefWidth="190.0" textFill="RED" visible="false" AnchorPane.leftAnchor="385.0" AnchorPane.rightAnchor="385.0" />
+   </children>
+</AnchorPane>

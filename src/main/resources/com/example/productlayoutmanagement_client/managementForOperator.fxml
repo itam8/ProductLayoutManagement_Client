@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="540.0" prefWidth="960.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.productlayoutmanagement_client.controller.ManagementForOperatorController">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="73.0" prefWidth="960.0">
+         <children>
+            <Label text="Товар" />
+            <TextField fx:id="productNameField" />
+            <Label text="Количество контейнеров">
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin></Label>
+            <Spinner fx:id="containersCountSpinner" prefHeight="25.0" prefWidth="70.0" />
+            <Button mnemonicParsing="false" onAction="#moveProductsToStore" prefHeight="25.0" prefWidth="110.0" text="Пополнить">
+               <HBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </HBox.margin>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#moveProductsToStock" prefHeight="25.0" prefWidth="110.0" text="Увезти на склад" />
+         </children></HBox>
+      <ScrollPane focusTraversable="false" prefHeight="511.0" prefWidth="960.0" style="-fx-background-color: transparent; -fx-border-color: gray;" VBox.vgrow="ALWAYS">
+         <content>
+            <Pane fx:id="pane" prefHeight="1080.0" prefWidth="1920.0" style="-fx-background-color: white;" />
+         </content>
+         <VBox.margin>
+            <Insets top="20.0" />
+         </VBox.margin>
+      </ScrollPane>
+   </children>
+</VBox>
